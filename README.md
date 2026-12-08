@@ -1,16 +1,42 @@
-## Hi there 👋
+# 👋 Hey, I'm Dylan Davies
 
-<!--
-**builtbydylandavies/builtbydylandavies** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Aspiring Software Developer | Technology Enthusiast | Lifelong Learner
 
-Here are some ideas to get you started:
+I'm a Grade 11 student from South Africa interested in software development, artificial intelligence, cybersecurity and emerging technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring new technologies, developing my coding skills and building projects that turn ideas into reality.
+
+
+
+### 🚀 About Me
+
+- 🌍 Based in Cape Town, South Africa
+- 💻 Interested in software development and computer science
+- 🤖 Exploring artificial intelligence and its real-world applications
+- 🔐 Interested in cybersecurity and technology
+- 📚 Always learning and working on new skills
+- 🎯 Focused on building practical projects and growing as a developer
+
+### 🛠️ Technologies & Tools
+
+**Languages & Development - Learning**
+- 🐍 Python
+- 🌐 HTML & CSS
+- ⚡ JavaScript / TypeScript
+
+**Tools & Platforms**
+- 💻 Visual Studio Code
+- 🐙 Git & GitHub
+- 🚀 GitHub Pages
+
+### 🌐 Find Me Online
+
+- 💼 [LinkedIn](linkedin.com/in/dylan-davies-274650454/)
+- 🐙 [GitHub](https://github.com/builtbydylandavies)
+- 🌍 [Portfolio Website](https://builtbydylandavies.github.io/dylan-davies-portfolio/)
+
+---
+
+### ⚡ My Philosophy
+
+> Keep learning. Keep building. Keep improving.
